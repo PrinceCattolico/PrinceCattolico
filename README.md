@@ -1,4 +1,4 @@
-# Prince Cattolico
+# PrinceCattolico
 
 Python & SQL developer building local tools
 
