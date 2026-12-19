@@ -1,6 +1,6 @@
 # Prince Cattolico
 
-Python & SQL developer building local-first tools, relational data warehouses, and lightweight Flask dashboards.
+Python & SQL developer building local tools
 
 **Portfolio:** [princecattolico.github.io](https://princecattolico.github.io)
 
